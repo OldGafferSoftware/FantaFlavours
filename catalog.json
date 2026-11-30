@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "version": 20,
- "generated": "2026-11-28",
+ "version": 21,
+ "generated": "2026-11-30",
  "count": 174,
  "license": "CC BY-SA 4.0",
  "attribution": "https://github.com/OldGafferSoftware/FantaFlavours#attribution",
@@ -1187,14 +1187,15 @@
    "notes": "A Halloween fruit punch with a Chucky-themed can.",
    "status": "retired",
    "markets": [
-    "US"
+    "US",
+    "Argentina"
    ],
    "availability": null,
    "zeroSugar": null,
    "since": "2025-09",
-   "update": "Halloween 2025 limited edition",
-   "sourceURL": "https://www.fangoria.com/fanta-halloween-cans/",
-   "changed": null,
+   "update": "Also sold in Argentina as a Halloween 2025 limited edition",
+   "sourceURL": "https://mercado.com.ar/protagonistas/fanta-se-une-a-universal-pictures-para-traer-a-chucky",
+   "changed": "2026-11-30",
    "discontinued": true
   },
   {
