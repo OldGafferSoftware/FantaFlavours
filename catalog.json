@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "version": 21,
- "generated": "2026-11-30",
+ "version": 22,
+ "generated": "2026-12-02",
  "count": 174,
  "license": "CC BY-SA 4.0",
  "attribution": "https://github.com/OldGafferSoftware/FantaFlavours#attribution",
@@ -92,14 +92,15 @@
     "Portugal",
     "Kenya",
     "Guatemala",
-    "Belarus"
+    "Belarus",
+    "Peru"
    ],
    "availability": null,
    "zeroSugar": true,
    "since": null,
-   "update": "Now also listed in Belarus, where it went on sale in 2022",
-   "sourceURL": "https://www.coca-cola.com/by/be/offerings/novyy-vkus-i-perekus-vstrechay-yarkuyu-fanta-vinograd",
-   "changed": "2026-11-19",
+   "update": "Now also on sale in Peru, where it launched as Fanta Uva in April 2026",
+   "sourceURL": "https://www.coca-cola.com/pe/es/media-center/fanta-se-une-a-xbox",
+   "changed": "2026-12-02",
    "discontinued": false
   },
   {
