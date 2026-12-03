@@ -1,8 +1,8 @@
 {
  "schemaVersion": 1,
- "version": 22,
- "generated": "2026-12-02",
- "count": 174,
+ "version": 23,
+ "generated": "2026-12-03",
+ "count": 175,
  "license": "CC BY-SA 4.0",
  "attribution": "https://github.com/OldGafferSoftware/FantaFlavours#attribution",
  "flavours": [
@@ -207,14 +207,15 @@
    "status": "current",
    "markets": [
     "Brazil",
-    "Portugal"
+    "Portugal",
+    "Bolivia"
    ],
    "availability": null,
    "zeroSugar": true,
    "since": null,
-   "update": "Sold in Portugal with no added sugar; a Brazil regional flavour between 2010 and 2020",
-   "sourceURL": "https://www.coca-cola.com/pt/pt/brands/fanta",
-   "changed": null,
+   "update": "Now also confirmed on the Bolivia range",
+   "sourceURL": "https://www.coca-cola.com/bo/es/brands/fanta/productos",
+   "changed": "2026-12-03",
    "discontinued": false
   },
   {
@@ -375,14 +376,15 @@
     "Denmark",
     "Greece",
     "Morocco",
-    "Belarus"
+    "Belarus",
+    "Bolivia"
    ],
    "availability": null,
    "zeroSugar": true,
    "since": null,
-   "update": "Now also confirmed on the Belarus range",
-   "sourceURL": "https://www.coca-cola.com/by/be/brands/fanta",
-   "changed": "2026-11-19",
+   "update": "Now also confirmed on the Bolivia range, as Fanta Limón",
+   "sourceURL": "https://www.coca-cola.com/bo/es/brands/fanta/productos",
+   "changed": "2026-12-03",
    "discontinued": false
   },
   {
@@ -913,14 +915,15 @@
    "status": "current",
    "markets": [
     "Netherlands",
-    "Argentina"
+    "Argentina",
+    "Chile"
    ],
    "availability": null,
    "zeroSugar": true,
    "since": null,
-   "update": "Zero Sugar in the Netherlands",
-   "sourceURL": "https://www.coca-cola.com/nl/nl/brands/fanta",
-   "changed": null,
+   "update": "Now also confirmed on the Chile range, as Fanta Pomelo",
+   "sourceURL": "https://www.coca-cola.com/cl/es/brands/fanta/productos",
+   "changed": "2026-12-03",
    "discontinued": false
   },
   {
@@ -2452,7 +2455,7 @@
    "id": "fanta-tangerine",
    "name": "Fanta Tangerine",
    "notes": "A tangerine (mandarin) soda.",
-   "status": null,
+   "status": "current",
    "markets": [
     "Canada",
     "Turkey",
@@ -2460,14 +2463,15 @@
     "Mexico",
     "Greece",
     "Belarus",
-    "Finland"
+    "Finland",
+    "Bolivia"
    ],
    "availability": null,
    "zeroSugar": null,
    "since": null,
-   "update": "Listed in a 2018 fan list of Fanta flavours worldwide; current status not confirmed",
-   "sourceURL": "https://nowthatsnifty.blogspot.com/2018/07/list-of-all-fanta-flavors-from-around.html",
-   "changed": null,
+   "update": "Confirmed on sale in Bolivia, as Fanta Mandarina",
+   "sourceURL": "https://www.coca-cola.com/bo/es/brands/fanta/productos",
+   "changed": "2026-12-03",
    "discontinued": false
   },
   {
@@ -3033,6 +3037,22 @@
    "update": "New in Australia as part of the Fanta Fantasies range",
    "sourceURL": "https://www.coca-cola.com/au/en/brands/fanta",
    "changed": "2026-11-25",
+   "discontinued": false
+  },
+  {
+   "id": "fanta-papaya",
+   "name": "Fanta Papaya",
+   "notes": "A papaya-flavoured soda sold in Bolivia.",
+   "status": "current",
+   "markets": [
+    "Bolivia"
+   ],
+   "availability": null,
+   "zeroSugar": null,
+   "since": null,
+   "update": "Added: listed on the Bolivia Fanta range",
+   "sourceURL": "https://www.coca-cola.com/bo/es/brands/fanta/productos",
+   "changed": "2026-12-03",
    "discontinued": false
   }
  ]
