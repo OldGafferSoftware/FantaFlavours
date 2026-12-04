@@ -1,8 +1,8 @@
 {
  "schemaVersion": 1,
- "version": 23,
- "generated": "2026-12-03",
- "count": 175,
+ "version": 24,
+ "generated": "2026-12-04",
+ "count": 177,
  "license": "CC BY-SA 4.0",
  "attribution": "https://github.com/OldGafferSoftware/FantaFlavours#attribution",
  "flavours": [
@@ -337,14 +337,15 @@
     "Thailand",
     "Philippines",
     "Japan",
-    "Indonesia"
+    "Indonesia",
+    "Cambodia"
    ],
    "availability": null,
    "zeroSugar": null,
    "since": null,
-   "update": "Sold in Thailand and Indonesia; in Japan, a limited nationwide return from September 2025",
-   "sourceURL": "https://www.coca-cola.com/jp/ja/media-center/news-20250910-11",
-   "changed": null,
+   "update": "Now also listed on the Cambodia range",
+   "sourceURL": "https://www.coca-cola.com/kh/en/brands/fanta",
+   "changed": "2026-12-04",
    "discontinued": false
   },
   {
@@ -3053,6 +3054,38 @@
    "update": "Added: listed on the Bolivia Fanta range",
    "sourceURL": "https://www.coca-cola.com/bo/es/brands/fanta/productos",
    "changed": "2026-12-03",
+   "discontinued": false
+  },
+  {
+   "id": "fanta-premio",
+   "name": "Fanta Premio",
+   "notes": "A red cola-flavoured soda sold in Colombia.",
+   "status": "current",
+   "markets": [
+    "Colombia"
+   ],
+   "availability": null,
+   "zeroSugar": false,
+   "since": null,
+   "update": "Added: listed on the Colombia Fanta range",
+   "sourceURL": "https://www.coca-cola.com/co/es/brands/fanta/productos",
+   "changed": "2026-12-04",
+   "discontinued": false
+  },
+  {
+   "id": "fanta-rojo",
+   "name": "Fanta Rojo",
+   "notes": "A red, reduced-sugar soda sold in Colombia, where Coca-Cola does not name a single fruit flavour for it.",
+   "status": "current",
+   "markets": [
+    "Colombia"
+   ],
+   "availability": null,
+   "zeroSugar": false,
+   "since": null,
+   "update": "Added: listed on the Colombia Fanta range",
+   "sourceURL": "https://www.coca-cola.com/co/es/brands/fanta/productos",
+   "changed": "2026-12-04",
    "discontinued": false
   }
  ]
