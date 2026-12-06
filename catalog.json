@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "version": 24,
- "generated": "2026-12-04",
+ "version": 25,
+ "generated": "2026-12-06",
  "count": 177,
  "license": "CC BY-SA 4.0",
  "attribution": "https://github.com/OldGafferSoftware/FantaFlavours#attribution",
@@ -93,14 +93,15 @@
     "Kenya",
     "Guatemala",
     "Belarus",
-    "Peru"
+    "Peru",
+    "Spain"
    ],
    "availability": null,
    "zeroSugar": true,
    "since": null,
-   "update": "Now also on sale in Peru, where it launched as Fanta Uva in April 2026",
-   "sourceURL": "https://www.coca-cola.com/pe/es/media-center/fanta-se-une-a-xbox",
-   "changed": "2026-12-02",
+   "update": "Now also listed on the Spain Fanta range",
+   "sourceURL": "https://www.coca-cola.com/es/es/brands/fanta",
+   "changed": "2026-12-06",
    "discontinued": false
   },
   {
