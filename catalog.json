@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "version": 25,
- "generated": "2026-12-06",
+ "version": 26,
+ "generated": "2026-12-07",
  "count": 177,
  "license": "CC BY-SA 4.0",
  "attribution": "https://github.com/OldGafferSoftware/FantaFlavours#attribution",
@@ -54,14 +54,15 @@
     "Singapore",
     "Spain",
     "United Arab Emirates",
-    "Egypt"
+    "Egypt",
+    "Maldives"
    ],
    "availability": null,
    "zeroSugar": true,
    "since": null,
-   "update": "Zero Sugar version in Indonesia; in Spain only on the Canary Islands",
-   "sourceURL": "https://www.coca-cola.com/ca/en/media-centre/news/fanta-strawberry-canada",
-   "changed": null,
+   "update": "Now also listed on the Maldives range",
+   "sourceURL": "https://coca-cola.com/mv/en/brands/fanta",
+   "changed": "2026-12-07",
    "discontinued": false
   },
   {
@@ -120,14 +121,15 @@
     "Guatemala",
     "Uganda",
     "Thailand",
-    "Belarus"
+    "Belarus",
+    "Algeria"
    ],
    "availability": null,
    "zeroSugar": true,
    "since": null,
-   "update": "Now also confirmed on the Belarus range",
-   "sourceURL": "https://www.coca-cola.com/by/be/brands/fanta",
-   "changed": "2026-11-19",
+   "update": "Now also listed on the Algeria range",
+   "sourceURL": "https://www.coca-cola.com/dz/ar/brands/fanta",
+   "changed": "2026-12-07",
    "discontinued": false
   },
   {
@@ -379,14 +381,15 @@
     "Greece",
     "Morocco",
     "Belarus",
-    "Bolivia"
+    "Bolivia",
+    "Algeria"
    ],
    "availability": null,
    "zeroSugar": true,
    "since": null,
-   "update": "Now also confirmed on the Bolivia range, as Fanta Limón",
-   "sourceURL": "https://www.coca-cola.com/bo/es/brands/fanta/productos",
-   "changed": "2026-12-03",
+   "update": "Now also listed on the Algeria range",
+   "sourceURL": "https://www.coca-cola.com/dz/ar/brands/fanta",
+   "changed": "2026-12-07",
    "discontinued": false
   },
   {
@@ -1110,14 +1113,15 @@
     "Morocco",
     "UK",
     "Tajikistan",
-    "Bangladesh"
+    "Bangladesh",
+    "Algeria"
    ],
    "availability": null,
    "zeroSugar": true,
    "since": null,
-   "update": "Now also listed on the Bangladesh range",
-   "sourceURL": "https://www.coca-cola.com/bd/bn/brands/fanta/product-fanta",
-   "changed": "2026-11-28",
+   "update": "Now also listed on the Algeria range",
+   "sourceURL": "https://www.coca-cola.com/dz/ar/brands/fanta",
+   "changed": "2026-12-07",
    "discontinued": false
   },
   {
@@ -1415,14 +1419,15 @@
     "Pakistan",
     "Bahrain",
     "Iran",
-    "Tajikistan"
+    "Tajikistan",
+    "Uzbekistan"
    ],
    "availability": null,
    "zeroSugar": null,
    "since": null,
-   "update": "Now also on sale in Tajikistan, listed there as new",
-   "sourceURL": "https://www.coca-cola.com/tj/ru/brands/fanta",
-   "changed": "2026-11-19",
+   "update": "Now also listed on the Uzbekistan range",
+   "sourceURL": "https://www.coca-cola.com/uz/ru/brands/fanta",
+   "changed": "2026-12-07",
    "discontinued": false
   },
   {
