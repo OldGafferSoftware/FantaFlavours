@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "version": 26,
- "generated": "2026-12-07",
+ "version": 27,
+ "generated": "2026-12-08",
  "count": 177,
  "license": "CC BY-SA 4.0",
  "attribution": "https://github.com/OldGafferSoftware/FantaFlavours#attribution",
@@ -95,14 +95,15 @@
     "Guatemala",
     "Belarus",
     "Peru",
-    "Spain"
+    "Spain",
+    "Cambodia"
    ],
    "availability": null,
    "zeroSugar": true,
    "since": null,
-   "update": "Now also listed on the Spain Fanta range",
-   "sourceURL": "https://www.coca-cola.com/es/es/brands/fanta",
-   "changed": "2026-12-06",
+   "update": "Now also listed on the Cambodia range",
+   "sourceURL": "https://www.coca-cola.com/kh/en/brands/fanta",
+   "changed": "2026-12-08",
    "discontinued": false
   },
   {
@@ -122,14 +123,15 @@
     "Uganda",
     "Thailand",
     "Belarus",
-    "Algeria"
+    "Algeria",
+    "Fiji"
    ],
    "availability": null,
    "zeroSugar": true,
    "since": null,
-   "update": "Now also listed on the Algeria range",
-   "sourceURL": "https://www.coca-cola.com/dz/ar/brands/fanta",
-   "changed": "2026-12-07",
+   "update": "Now also listed on the Fiji range",
+   "sourceURL": "https://www.coca-cola.com/fj/en/brands/fanta",
+   "changed": "2026-12-08",
    "discontinued": false
   },
   {
@@ -668,14 +670,15 @@
     "Finland",
     "Denmark",
     "UK",
-    "Papua New Guinea"
+    "Papua New Guinea",
+    "Fiji"
    ],
    "availability": null,
    "zeroSugar": true,
    "since": null,
-   "update": "Now also on sale in Papua New Guinea, from July 2025",
-   "sourceURL": "https://www.coca-cola.com/pg/en/media-centre/wanta-fanta-new-fanta-raspberry-launches-in-papua-new-guinea",
-   "changed": "2026-11-19",
+   "update": "Now also listed on the Fiji range",
+   "sourceURL": "https://www.coca-cola.com/fj/en/brands/fanta",
+   "changed": "2026-12-08",
    "discontinued": false
   },
   {
