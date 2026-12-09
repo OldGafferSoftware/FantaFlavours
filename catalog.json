@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "version": 27,
- "generated": "2026-12-08",
+ "version": 28,
+ "generated": "2026-12-09",
  "count": 177,
  "license": "CC BY-SA 4.0",
  "attribution": "https://github.com/OldGafferSoftware/FantaFlavours#attribution",
@@ -55,14 +55,15 @@
     "Spain",
     "United Arab Emirates",
     "Egypt",
-    "Maldives"
+    "Maldives",
+    "Malaysia"
    ],
    "availability": null,
    "zeroSugar": true,
    "since": null,
-   "update": "Now also listed on the Maldives range",
-   "sourceURL": "https://coca-cola.com/mv/en/brands/fanta",
-   "changed": "2026-12-07",
+   "update": "Now also listed on the Malaysia range",
+   "sourceURL": "https://www.coca-cola.com/my/ms/brands/fanta",
+   "changed": "2026-12-09",
    "discontinued": false
   },
   {
@@ -96,14 +97,15 @@
     "Belarus",
     "Peru",
     "Spain",
-    "Cambodia"
+    "Cambodia",
+    "Malaysia"
    ],
    "availability": null,
    "zeroSugar": true,
    "since": null,
-   "update": "Now also listed on the Cambodia range",
-   "sourceURL": "https://www.coca-cola.com/kh/en/brands/fanta",
-   "changed": "2026-12-08",
+   "update": "Now also listed on the Malaysia range",
+   "sourceURL": "https://www.coca-cola.com/my/ms/brands/fanta",
+   "changed": "2026-12-09",
    "discontinued": false
   },
   {
