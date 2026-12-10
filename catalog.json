@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "version": 28,
- "generated": "2026-12-09",
+ "version": 29,
+ "generated": "2026-12-10",
  "count": 177,
  "license": "CC BY-SA 4.0",
  "attribution": "https://github.com/OldGafferSoftware/FantaFlavours#attribution",
@@ -126,14 +126,16 @@
     "Thailand",
     "Belarus",
     "Algeria",
-    "Fiji"
+    "Fiji",
+    "El Salvador",
+    "Paraguay"
    ],
    "availability": null,
    "zeroSugar": true,
    "since": null,
-   "update": "Now also listed on the Fiji range",
-   "sourceURL": "https://www.coca-cola.com/fj/en/brands/fanta",
-   "changed": "2026-12-08",
+   "update": "Now also listed on the El Salvador and Paraguay ranges, as Fanta Piña",
+   "sourceURL": "https://www.coca-cola.com/py/es/brands/fanta/productos",
+   "changed": "2026-12-10",
    "discontinued": false
   },
   {
@@ -215,14 +217,15 @@
    "markets": [
     "Brazil",
     "Portugal",
-    "Bolivia"
+    "Bolivia",
+    "Paraguay"
    ],
    "availability": null,
    "zeroSugar": true,
    "since": null,
-   "update": "Now also confirmed on the Bolivia range",
-   "sourceURL": "https://www.coca-cola.com/bo/es/brands/fanta/productos",
-   "changed": "2026-12-03",
+   "update": "Now also listed on the Paraguay range",
+   "sourceURL": "https://www.coca-cola.com/py/es/brands/fanta/productos",
+   "changed": "2026-12-10",
    "discontinued": false
   },
   {
@@ -926,14 +929,15 @@
    "markets": [
     "Netherlands",
     "Argentina",
-    "Chile"
+    "Chile",
+    "Paraguay"
    ],
    "availability": null,
    "zeroSugar": true,
    "since": null,
-   "update": "Now also confirmed on the Chile range, as Fanta Pomelo",
-   "sourceURL": "https://www.coca-cola.com/cl/es/brands/fanta/productos",
-   "changed": "2026-12-03",
+   "update": "Now also listed on the Paraguay range",
+   "sourceURL": "https://www.coca-cola.com/py/es/brands/fanta/productos",
+   "changed": "2026-12-10",
    "discontinued": false
   },
   {
