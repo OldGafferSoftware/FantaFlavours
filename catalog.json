@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "version": 29,
- "generated": "2026-12-10",
+ "version": 30,
+ "generated": "2026-12-11",
  "count": 177,
  "license": "CC BY-SA 4.0",
  "attribution": "https://github.com/OldGafferSoftware/FantaFlavours#attribution",
@@ -98,14 +98,15 @@
     "Peru",
     "Spain",
     "Cambodia",
-    "Malaysia"
+    "Malaysia",
+    "Ecuador"
    ],
    "availability": null,
    "zeroSugar": true,
    "since": null,
-   "update": "Now also listed on the Malaysia range",
-   "sourceURL": "https://www.coca-cola.com/my/ms/brands/fanta",
-   "changed": "2026-12-09",
+   "update": "Now also listed on the Ecuador range",
+   "sourceURL": "https://www.coca-cola.com/ec/es/brands/fanta/productos",
+   "changed": "2026-12-11",
    "discontinued": false
   },
   {
