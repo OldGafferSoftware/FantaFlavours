@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "version": 30,
- "generated": "2026-12-11",
+ "version": 31,
+ "generated": "2026-12-12",
  "count": 177,
  "license": "CC BY-SA 4.0",
  "attribution": "https://github.com/OldGafferSoftware/FantaFlavours#attribution",
@@ -99,14 +99,15 @@
     "Spain",
     "Cambodia",
     "Malaysia",
-    "Ecuador"
+    "Ecuador",
+    "Mongolia"
    ],
    "availability": null,
    "zeroSugar": true,
    "since": null,
-   "update": "Now also listed on the Ecuador range",
-   "sourceURL": "https://www.coca-cola.com/ec/es/brands/fanta/productos",
-   "changed": "2026-12-11",
+   "update": "Now also listed on the Mongolia range",
+   "sourceURL": "https://www.coca-cola.com/mn/en/brands/fanta",
+   "changed": "2026-12-12",
    "discontinued": false
   },
   {
@@ -129,14 +130,15 @@
     "Algeria",
     "Fiji",
     "El Salvador",
-    "Paraguay"
+    "Paraguay",
+    "Mongolia"
    ],
    "availability": null,
    "zeroSugar": true,
    "since": null,
-   "update": "Now also listed on the El Salvador and Paraguay ranges, as Fanta Piña",
-   "sourceURL": "https://www.coca-cola.com/py/es/brands/fanta/productos",
-   "changed": "2026-12-10",
+   "update": "Now also listed on the Mongolia range",
+   "sourceURL": "https://www.coca-cola.com/mn/en/brands/fanta",
+   "changed": "2026-12-12",
    "discontinued": false
   },
   {
@@ -148,14 +150,15 @@
     "US",
     "Japan",
     "South Korea",
-    "China"
+    "China",
+    "Mongolia"
    ],
    "availability": null,
    "zeroSugar": true,
    "since": null,
-   "update": "Zero Sugar “refreshing peach” in South Korea",
-   "sourceURL": "https://www.coca-cola.com/us/en/brands/fanta/products",
-   "changed": null,
+   "update": "Now also listed on the Mongolia range",
+   "sourceURL": "https://www.coca-cola.com/mn/en/brands/fanta",
+   "changed": "2026-12-12",
    "discontinued": false
   },
   {
@@ -329,14 +332,15 @@
     "Hungary",
     "Denmark",
     "Belgium",
-    "Greece"
+    "Greece",
+    "Cyprus"
    ],
    "availability": null,
    "zeroSugar": true,
    "since": null,
-   "update": "Widely sold in Europe, usually with a Zero Sugar version",
-   "sourceURL": "https://www.coca-cola.com/de/de/brands/fanta",
-   "changed": null,
+   "update": "Now also listed on the Cyprus range",
+   "sourceURL": "https://www.coca-cola.com/cy/el/brands/fanta",
+   "changed": "2026-12-12",
    "discontinued": false
   },
   {
@@ -390,14 +394,15 @@
     "Morocco",
     "Belarus",
     "Bolivia",
-    "Algeria"
+    "Algeria",
+    "Cyprus"
    ],
    "availability": null,
    "zeroSugar": true,
    "since": null,
-   "update": "Now also listed on the Algeria range",
-   "sourceURL": "https://www.coca-cola.com/dz/ar/brands/fanta",
-   "changed": "2026-12-07",
+   "update": "Now also listed on the Cyprus range",
+   "sourceURL": "https://www.coca-cola.com/cy/el/brands/fanta",
+   "changed": "2026-12-12",
    "discontinued": false
   },
   {
@@ -1124,14 +1129,15 @@
     "UK",
     "Tajikistan",
     "Bangladesh",
-    "Algeria"
+    "Algeria",
+    "Mongolia"
    ],
    "availability": null,
    "zeroSugar": true,
    "since": null,
-   "update": "Now also listed on the Algeria range",
-   "sourceURL": "https://www.coca-cola.com/dz/ar/brands/fanta",
-   "changed": "2026-12-07",
+   "update": "Now also listed on the Mongolia range",
+   "sourceURL": "https://www.coca-cola.com/mn/en/brands/fanta",
+   "changed": "2026-12-12",
    "discontinued": false
   },
   {
@@ -1392,14 +1398,15 @@
    "markets": [
     "Greece",
     "UK",
-    "Austria"
+    "Austria",
+    "Cyprus"
    ],
    "availability": null,
    "zeroSugar": null,
    "since": null,
-   "update": "Now also on sale in Austria, from April 2026",
-   "sourceURL": "https://www.leadersnet.at/news/99590,coca-cola-laeutet-sommersaison-mit-neuen-geschmacksrichtungen.html",
-   "changed": "2026-11-26",
+   "update": "Now also listed on the Cyprus range",
+   "sourceURL": "https://www.coca-cola.com/cy/el/brands/fanta",
+   "changed": "2026-12-12",
    "discontinued": false
   },
   {
