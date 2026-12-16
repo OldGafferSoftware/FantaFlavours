@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "version": 32,
- "generated": "2026-12-13",
+ "version": 33,
+ "generated": "2026-12-16",
  "count": 177,
  "license": "CC BY-SA 4.0",
  "attribution": "https://github.com/OldGafferSoftware/FantaFlavours#attribution",
@@ -111,14 +111,16 @@
     "Saint Kitts and Nevis",
     "Sint Maarten",
     "Saint Vincent and the Grenadines",
-    "Suriname"
+    "Suriname",
+    "Costa Rica",
+    "Moldova"
    ],
    "availability": null,
    "zeroSugar": true,
    "since": null,
-   "update": "Now also listed on the Caribbean range, including Jamaica, Trinidad and Tobago, the Bahamas and Haiti",
-   "sourceURL": "https://www.coca-cola.com/cb/en/brands/fanta/products",
-   "changed": "2026-12-13",
+   "update": "Now also listed on the Costa Rica and Moldova ranges",
+   "sourceURL": "https://www.coca-cola.com/md/ro/brands/fanta",
+   "changed": "2026-12-16",
    "discontinued": false
   },
   {
@@ -142,14 +144,15 @@
     "Fiji",
     "El Salvador",
     "Paraguay",
-    "Mongolia"
+    "Mongolia",
+    "Papua New Guinea"
    ],
    "availability": null,
    "zeroSugar": true,
    "since": null,
-   "update": "Now also listed on the Mongolia range",
-   "sourceURL": "https://www.coca-cola.com/mn/en/brands/fanta",
-   "changed": "2026-12-12",
+   "update": "Now also listed on the Papua New Guinea range",
+   "sourceURL": "https://www.coca-cola.com/pg/en/brands/fanta",
+   "changed": "2026-12-16",
    "discontinued": false
   },
   {
@@ -434,14 +437,15 @@
     "Czech Republic",
     "Slovakia",
     "Belgium",
-    "Denmark"
+    "Denmark",
+    "Moldova"
    ],
    "availability": null,
    "zeroSugar": true,
    "since": null,
-   "update": "Lemon and elderflower; Zero version in Poland",
-   "sourceURL": "https://www.coca-cola.com/ch/de/brands/fanta",
-   "changed": null,
+   "update": "Now also listed on the Moldova range",
+   "sourceURL": "https://www.coca-cola.com/md/ro/brands/fanta",
+   "changed": "2026-12-16",
    "discontinued": false
   },
   {
@@ -693,14 +697,15 @@
     "Denmark",
     "UK",
     "Papua New Guinea",
-    "Fiji"
+    "Fiji",
+    "Moldova"
    ],
    "availability": null,
    "zeroSugar": true,
    "since": null,
-   "update": "Now also listed on the Fiji range",
-   "sourceURL": "https://www.coca-cola.com/fj/en/brands/fanta",
-   "changed": "2026-12-08",
+   "update": "Now also listed on the Moldova range",
+   "sourceURL": "https://www.coca-cola.com/md/ro/brands/fanta",
+   "changed": "2026-12-16",
    "discontinued": false
   },
   {
@@ -1178,14 +1183,15 @@
     "Romania",
     "Serbia",
     "Bulgaria",
-    "Ukraine"
+    "Ukraine",
+    "Moldova"
    ],
    "availability": null,
    "zeroSugar": null,
    "since": null,
-   "update": null,
-   "sourceURL": "https://www.coca-cola.com/ro/ro/brands/fanta",
-   "changed": null,
+   "update": "Now also listed on the Moldova range",
+   "sourceURL": "https://www.coca-cola.com/md/ro/brands/fanta",
+   "changed": "2026-12-16",
    "discontinued": false
   },
   {
