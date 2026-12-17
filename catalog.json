@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "version": 33,
- "generated": "2026-12-16",
+ "version": 34,
+ "generated": "2026-12-17",
  "count": 177,
  "license": "CC BY-SA 4.0",
  "attribution": "https://github.com/OldGafferSoftware/FantaFlavours#attribution",
@@ -2378,14 +2378,15 @@
     "Belgium",
     "Norway",
     "Malaysia",
-    "Singapore"
+    "Singapore",
+    "Australia"
    ],
    "availability": null,
    "zeroSugar": null,
    "since": null,
-   "update": "Listed in a 2018 fan list of Fanta flavours worldwide; current status not confirmed",
-   "sourceURL": "https://nowthatsnifty.blogspot.com/2018/07/list-of-all-fanta-flavors-from-around.html",
-   "changed": null,
+   "update": "Confirmed in Australia, where it joined the regular range in April 2013",
+   "sourceURL": "https://www.coca-cola.com/au/en/media-center/fanta-mixes-up-the-fun-with-its-flavour-lab",
+   "changed": "2026-12-17",
    "discontinued": false
   },
   {
@@ -2672,28 +2673,28 @@
    ],
    "availability": null,
    "zeroSugar": null,
-   "since": null,
-   "update": "Listed in a 2018 fan list of Fanta flavours worldwide; current status not confirmed",
-   "sourceURL": "https://nowthatsnifty.blogspot.com/2018/07/list-of-all-fanta-flavors-from-around.html",
-   "changed": null,
+   "since": "2013-04",
+   "update": "Confirmed as a limited edition launched in Australia in April 2013",
+   "sourceURL": "https://www.coca-cola.com/au/en/media-center/fanta-mixes-up-the-fun-with-its-flavour-lab",
+   "changed": "2026-12-17",
    "discontinued": false
   },
   {
    "id": "fanta-strawberry-sherbet-fizz",
    "name": "Fanta Strawberry Sherbet Fizz",
    "notes": "A strawberry sherbet soda.",
-   "status": null,
+   "status": "retired",
    "markets": [
     "Australia",
     "New Zealand"
    ],
    "availability": null,
    "zeroSugar": null,
-   "since": null,
-   "update": "Listed in a 2018 fan list of Fanta flavours worldwide; current status not confirmed",
-   "sourceURL": "https://nowthatsnifty.blogspot.com/2018/07/list-of-all-fanta-flavors-from-around.html",
-   "changed": null,
-   "discontinued": false
+   "since": "2016-03",
+   "update": "Confirmed as a 12-month limited edition launched in Australia in March 2016; that run has ended",
+   "sourceURL": "https://coca-cola.com/au/en/media-center/fanta-seeks-to-capitalise-on-success-of-rainbow-flavours-with-launch-of-strawberry-sherbet-fizz",
+   "changed": "2026-12-17",
+   "discontinued": true
   },
   {
    "id": "fanta-lychee",
