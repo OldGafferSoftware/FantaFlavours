@@ -1,8 +1,8 @@
 {
  "schemaVersion": 1,
- "version": 34,
- "generated": "2026-12-17",
- "count": 177,
+ "version": 35,
+ "generated": "2026-12-18",
+ "count": 178,
  "license": "CC BY-SA 4.0",
  "attribution": "https://github.com/OldGafferSoftware/FantaFlavours#attribution",
  "flavours": [
@@ -113,14 +113,15 @@
     "Saint Vincent and the Grenadines",
     "Suriname",
     "Costa Rica",
-    "Moldova"
+    "Moldova",
+    "North Macedonia"
    ],
    "availability": null,
    "zeroSugar": true,
    "since": null,
-   "update": "Now also listed on the Costa Rica and Moldova ranges",
-   "sourceURL": "https://www.coca-cola.com/md/ro/brands/fanta",
-   "changed": "2026-12-16",
+   "update": "Now also listed on the North Macedonia range",
+   "sourceURL": "https://www.coca-cola.com/mk/mk/brands/fanta",
+   "changed": "2026-12-18",
    "discontinued": false
   },
   {
@@ -438,14 +439,15 @@
     "Slovakia",
     "Belgium",
     "Denmark",
-    "Moldova"
+    "Moldova",
+    "North Macedonia"
    ],
    "availability": null,
    "zeroSugar": true,
    "since": null,
-   "update": "Now also listed on the Moldova range",
-   "sourceURL": "https://www.coca-cola.com/md/ro/brands/fanta",
-   "changed": "2026-12-16",
+   "update": "Now also listed on the North Macedonia range",
+   "sourceURL": "https://www.coca-cola.com/mk/mk/brands/fanta",
+   "changed": "2026-12-18",
    "discontinued": false
   },
   {
@@ -1184,14 +1186,15 @@
     "Serbia",
     "Bulgaria",
     "Ukraine",
-    "Moldova"
+    "Moldova",
+    "North Macedonia"
    ],
    "availability": null,
    "zeroSugar": null,
    "since": null,
-   "update": "Now also listed on the Moldova range",
-   "sourceURL": "https://www.coca-cola.com/md/ro/brands/fanta",
-   "changed": "2026-12-16",
+   "update": "Now also listed on the North Macedonia range",
+   "sourceURL": "https://www.coca-cola.com/mk/mk/brands/fanta",
+   "changed": "2026-12-18",
    "discontinued": false
   },
   {
@@ -3127,6 +3130,22 @@
    "update": "Added: listed on the Colombia Fanta range",
    "sourceURL": "https://www.coca-cola.com/co/es/brands/fanta/productos",
    "changed": "2026-12-04",
+   "discontinued": false
+  },
+  {
+   "id": "fanta-lemonade",
+   "name": "Fanta Lemonade",
+   "notes": "A lemonade-style soda with fruity notes, made for local tastes in Kazakhstan.",
+   "status": null,
+   "markets": [
+    "Kazakhstan"
+   ],
+   "availability": null,
+   "zeroSugar": null,
+   "since": "2024",
+   "update": "Confirmed as launched in Kazakhstan in spring 2024; current status not confirmed",
+   "sourceURL": "https://www.coca-cola.com/kz/ru/media-center/new-flavors-from-coca-cola-in-kazakhstan-rus",
+   "changed": "2026-12-18",
    "discontinued": false
   }
  ]
