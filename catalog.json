@@ -1,8 +1,8 @@
 {
  "schemaVersion": 1,
- "version": 35,
- "generated": "2026-12-18",
- "count": 178,
+ "version": 36,
+ "generated": "2026-12-19",
+ "count": 182,
  "license": "CC BY-SA 4.0",
  "attribution": "https://github.com/OldGafferSoftware/FantaFlavours#attribution",
  "flavours": [
@@ -1524,11 +1524,11 @@
     "Japan"
    ],
    "availability": null,
-   "zeroSugar": null,
+   "zeroSugar": false,
    "since": "2020-03",
-   "update": null,
-   "sourceURL": "https://zenpop.jp/blog/post/5111/most-original-japanese-fanta-flavors",
-   "changed": null,
+   "update": "Confirmed as launched in Japan in March 2020 and reworked in March 2021; current status not confirmed",
+   "sourceURL": "https://www.coca-cola.com/jp/ja/media-center/news-20210217-11",
+   "changed": "2026-12-19",
    "discontinued": false
   },
   {
@@ -1615,16 +1615,16 @@
    "id": "fanta-golden-kiwi",
    "name": "Fanta Golden Kiwi",
    "notes": "A golden kiwi soda.",
-   "status": null,
+   "status": "limited",
    "markets": [
     "Japan"
    ],
    "availability": null,
-   "zeroSugar": null,
-   "since": null,
-   "update": null,
-   "sourceURL": "https://zenpop.jp/blog/post/5111/most-original-japanese-fanta-flavors",
-   "changed": null,
+   "zeroSugar": false,
+   "since": "2021-08",
+   "update": "Confirmed as a limited summer 2021 release in Japan, sold as Golden Kiwi + Salt",
+   "sourceURL": "https://www.coca-cola.com/jp/ja/media-center/news-20210802-11-1",
+   "changed": "2026-12-19",
    "discontinued": false
   },
   {
@@ -1743,16 +1743,16 @@
    "id": "fanta-japan-golden-grape",
    "name": "Fanta Golden Grape",
    "notes": "A golden grape soda.",
-   "status": null,
+   "status": "limited",
    "markets": [
     "Japan"
    ],
    "availability": null,
-   "zeroSugar": null,
+   "zeroSugar": false,
    "since": null,
-   "update": "Listed in a 2018 fan list of Fanta flavours worldwide; current status not confirmed",
-   "sourceURL": "https://nowthatsnifty.blogspot.com/2018/07/list-of-all-fanta-flavors-from-around.html",
-   "changed": null,
+   "update": "Confirmed as a limited-time return in Japan from February 2024",
+   "sourceURL": "https://www.coca-cola.com/jp/ja/media-center/news-20240129-11",
+   "changed": "2026-12-19",
    "discontinued": false
   },
   {
@@ -3146,6 +3146,70 @@
    "update": "Confirmed as launched in Kazakhstan in spring 2024; current status not confirmed",
    "sourceURL": "https://www.coca-cola.com/kz/ru/media-center/new-flavors-from-coca-cola-in-kazakhstan-rus",
    "changed": "2026-12-18",
+   "discontinued": false
+  },
+  {
+   "id": "fanta-yokubari-mix-yogurt-banana",
+   "name": "Fanta Yokubari Mix Yogurt Banana",
+   "notes": "A banana soda blended with a yogurt flavour, the first of Japan's Yokubari Mix series.",
+   "status": "limited",
+   "markets": [
+    "Japan"
+   ],
+   "availability": null,
+   "zeroSugar": false,
+   "since": "2019-01",
+   "update": "Limited-time release in Japan from January 2019",
+   "sourceURL": "https://www.coca-cola.com/jp/ja/media-center/news-20181220-14",
+   "changed": "2026-12-19",
+   "discontinued": false
+  },
+  {
+   "id": "fanta-yokubari-mix-pink-grapefruit",
+   "name": "Fanta Yokubari Mix Pink Grapefruit",
+   "notes": "A pink grapefruit soda with added vitamin C from Japan's Yokubari Mix series.",
+   "status": "limited",
+   "markets": [
+    "Japan"
+   ],
+   "availability": null,
+   "zeroSugar": false,
+   "since": "2019-05",
+   "update": "Limited-time release in Japan from May 2019",
+   "sourceURL": "https://www.coca-cola.com/jp/ja/media-center/news-20190507-14",
+   "changed": "2026-12-19",
+   "discontinued": false
+  },
+  {
+   "id": "fanta-yokubari-mix-mixed-berry",
+   "name": "Fanta Yokubari Mix Mixed Berry",
+   "notes": "A mixed berry soda from Japan's Yokubari Mix series, with added polyphenols and vitamin E.",
+   "status": "limited",
+   "markets": [
+    "Japan"
+   ],
+   "availability": null,
+   "zeroSugar": false,
+   "since": "2019-11",
+   "update": "Limited-time release in Japan from November 2019",
+   "sourceURL": "https://www.coca-cola.com/jp/ja/media-center/news-20191105-14",
+   "changed": "2026-12-19",
+   "discontinued": false
+  },
+  {
+   "id": "fanta-passion-red-orange",
+   "name": "Fanta Passion Red Orange",
+   "notes": "A deep red blood orange soda with a slightly bitter edge, sold in Japan for Halloween.",
+   "status": "limited",
+   "markets": [
+    "Japan"
+   ],
+   "availability": null,
+   "zeroSugar": false,
+   "since": "2018-09",
+   "update": "Limited Halloween release in Japan from September 2018",
+   "sourceURL": "https://www.coca-cola.com/jp/ja/media-center/news-20180830-14",
+   "changed": "2026-12-19",
    "discontinued": false
   }
  ]
