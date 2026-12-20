@@ -1,8 +1,8 @@
 {
  "schemaVersion": 1,
- "version": 36,
- "generated": "2026-12-19",
- "count": 182,
+ "version": 37,
+ "generated": "2026-12-20",
+ "count": 191,
  "license": "CC BY-SA 4.0",
  "attribution": "https://github.com/OldGafferSoftware/FantaFlavours#attribution",
  "flavours": [
@@ -621,16 +621,16 @@
    "id": "fanta-yoghurush-strawberry",
    "name": "Fanta Yoghurush Mellow Strawberry",
    "notes": "A yoghurt and strawberry soda sold in Japan.",
-   "status": null,
+   "status": "limited",
    "markets": [
     "Japan"
    ],
    "availability": null,
    "zeroSugar": null,
-   "since": null,
-   "update": null,
-   "sourceURL": "https://essential-japan.com/?p=37618",
-   "changed": null,
+   "since": "2023-03",
+   "update": "Confirmed as a limited spring release in Japan from March 2023",
+   "sourceURL": "https://www.coca-cola.com/jp/ja/media-center/news-20230307-11",
+   "changed": "2026-12-20",
    "discontinued": false
   },
   {
@@ -3210,6 +3210,150 @@
    "update": "Limited Halloween release in Japan from September 2018",
    "sourceURL": "https://www.coca-cola.com/jp/ja/media-center/news-20180830-14",
    "changed": "2026-12-19",
+   "discontinued": false
+  },
+  {
+   "id": "fanta-zero-sugar-dragon-fruit",
+   "name": "Fanta Zero Sugar Dragon Fruit",
+   "notes": "A sugar-free, caffeine-free dragon fruit soda sold for a limited time in the US.",
+   "status": "retired",
+   "markets": [
+    "US"
+   ],
+   "availability": null,
+   "zeroSugar": true,
+   "since": "2022-02",
+   "update": "Limited run from February to July 2022 has ended",
+   "sourceURL": "https://coca-colacompany.com/news/fanta-dragon-fruit-zero-sugar-launch",
+   "changed": "2026-12-20",
+   "discontinued": true
+  },
+  {
+   "id": "fanta-green-mango",
+   "name": "Fanta Green Mango",
+   "notes": "A raw green mango soda made for the Indian market.",
+   "status": null,
+   "markets": [
+    "India"
+   ],
+   "availability": null,
+   "zeroSugar": null,
+   "since": "2016",
+   "update": "Launched in India in 2016; not on the current India Fanta page, so status not confirmed",
+   "sourceURL": "https://www.just-drinks.com/news/coca-cola-indias-fanta-green-mango-product-launch",
+   "changed": "2026-12-20",
+   "discontinued": false
+  },
+  {
+   "id": "fanta-amanatsu",
+   "name": "Fanta Amanatsu",
+   "notes": "A sweet and sour summer citrus soda made with Japan's amanatsu orange, sold as Fanta Hitonatsu no Amanatsu.",
+   "status": "limited",
+   "markets": [
+    "Japan"
+   ],
+   "availability": null,
+   "zeroSugar": false,
+   "since": "2023-07",
+   "update": "Limited-time release in Japan from July 2023",
+   "sourceURL": "https://www.coca-cola.com/jp/ja/media-center/news-20230628-11",
+   "changed": "2026-12-20",
+   "discontinued": false
+  },
+  {
+   "id": "fanta-yoghurush",
+   "name": "Fanta Yoghurush",
+   "notes": "A yogurt-flavoured soda with white grape, made with real yogurt, that started Japan's Yoghurush series.",
+   "status": null,
+   "markets": [
+    "Japan"
+   ],
+   "availability": null,
+   "zeroSugar": null,
+   "since": "2021-04",
+   "update": "Launched in Japan in April 2021",
+   "sourceURL": "https://www.coca-cola.com/jp/ja/media-center/news-20210412-11-3",
+   "changed": "2026-12-20",
+   "discontinued": false
+  },
+  {
+   "id": "fanta-yoghurush-white-peach-yellow-peach",
+   "name": "Fanta Yoghurush White Peach & Yellow Peach",
+   "notes": "A yogurt soda with white and yellow peach purée, a spring flavour in Japan's Yoghurush series.",
+   "status": "limited",
+   "markets": [
+    "Japan"
+   ],
+   "availability": null,
+   "zeroSugar": null,
+   "since": "2022-02",
+   "update": "Limited-time release in Japan from February 2022",
+   "sourceURL": "https://www.coca-cola.com/jp/ja/media-center/news-20220224-11",
+   "changed": "2026-12-20",
+   "discontinued": false
+  },
+  {
+   "id": "fanta-yoghurush-grape-muscat",
+   "name": "Fanta Yoghurush Grape & Muscat",
+   "notes": "A yogurt soda with grape and muscat, an autumn flavour in Japan's Yoghurush series.",
+   "status": "limited",
+   "markets": [
+    "Japan"
+   ],
+   "availability": null,
+   "zeroSugar": null,
+   "since": "2022-11",
+   "update": "Limited-time release in Japan from November 2022",
+   "sourceURL": "https://www.coca-cola.com/jp/ja/media-center/news-20221115-11",
+   "changed": "2026-12-20",
+   "discontinued": false
+  },
+  {
+   "id": "fanta-yoghurush-marble-orange",
+   "name": "Fanta Yoghurush Marble Orange",
+   "notes": "A yogurt soda with orange jelly pieces that swirl into a marble pattern when the bottle is turned.",
+   "status": "limited",
+   "markets": [
+    "Japan"
+   ],
+   "availability": null,
+   "zeroSugar": null,
+   "since": "2024-07",
+   "update": "Limited-time release in Japan from July 2024",
+   "sourceURL": "https://www.coca-cola.com/jp/ja/media-center/news-20240624-11",
+   "changed": "2026-12-20",
+   "discontinued": false
+  },
+  {
+   "id": "fanta-yoghurush-marble-peach",
+   "name": "Fanta Yoghurush Marble Peach",
+   "notes": "A yogurt soda with peach jelly pieces that swirl into a marble pattern when the bottle is turned.",
+   "status": "limited",
+   "markets": [
+    "Japan"
+   ],
+   "availability": null,
+   "zeroSugar": null,
+   "since": "2024-10",
+   "update": "Limited-time release in Japan from October 2024",
+   "sourceURL": "https://www.coca-cola.com/jp/ja/media-center/news-20241024-11",
+   "changed": "2026-12-20",
+   "discontinued": false
+  },
+  {
+   "id": "fanta-yogurt-tropical",
+   "name": "Fanta Yogurt Tropical",
+   "notes": "A tangy yogurt soda blended with pineapple, mango, guava and passion fruit.",
+   "status": "limited",
+   "markets": [
+    "Japan"
+   ],
+   "availability": null,
+   "zeroSugar": null,
+   "since": "2018-07",
+   "update": "Limited-time release in Japan from July 2018",
+   "sourceURL": "https://www.coca-cola.com/jp/ja/media-center/news-20180704-11",
+   "changed": "2026-12-20",
    "discontinued": false
   }
  ]
