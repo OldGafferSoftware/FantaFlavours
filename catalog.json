@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "version": 37,
- "generated": "2026-12-20",
+ "version": 38,
+ "generated": "2026-12-21",
  "count": 191,
  "license": "CC BY-SA 4.0",
  "attribution": "https://github.com/OldGafferSoftware/FantaFlavours#attribution",
@@ -114,14 +114,15 @@
     "Suriname",
     "Costa Rica",
     "Moldova",
-    "North Macedonia"
+    "North Macedonia",
+    "Slovenia"
    ],
    "availability": null,
    "zeroSugar": true,
    "since": null,
-   "update": "Now also listed on the North Macedonia range",
-   "sourceURL": "https://www.coca-cola.com/mk/mk/brands/fanta",
-   "changed": "2026-12-18",
+   "update": "Now also listed on the Slovenia range",
+   "sourceURL": "https://www.coca-cola.com/si/sl/brands/fanta",
+   "changed": "2026-12-21",
    "discontinued": false
   },
   {
@@ -348,14 +349,15 @@
     "Denmark",
     "Belgium",
     "Greece",
-    "Cyprus"
+    "Cyprus",
+    "Kosovo"
    ],
    "availability": null,
    "zeroSugar": true,
    "since": null,
-   "update": "Now also listed on the Cyprus range",
-   "sourceURL": "https://www.coca-cola.com/cy/el/brands/fanta",
-   "changed": "2026-12-12",
+   "update": "Now also listed on the Kosovo range",
+   "sourceURL": "https://www.coca-cola.com/xk/sr/brands/fanta",
+   "changed": "2026-12-21",
    "discontinued": false
   },
   {
@@ -410,14 +412,16 @@
     "Belarus",
     "Bolivia",
     "Algeria",
-    "Cyprus"
+    "Cyprus",
+    "Slovenia",
+    "Lithuania"
    ],
    "availability": null,
    "zeroSugar": true,
    "since": null,
-   "update": "Now also listed on the Cyprus range",
-   "sourceURL": "https://www.coca-cola.com/cy/el/brands/fanta",
-   "changed": "2026-12-12",
+   "update": "Now also listed on the Slovenia and Lithuania ranges",
+   "sourceURL": "https://www.coca-cola.com/si/sl/brands/fanta",
+   "changed": "2026-12-21",
    "discontinued": false
   },
   {
@@ -440,14 +444,17 @@
     "Belgium",
     "Denmark",
     "Moldova",
-    "North Macedonia"
+    "North Macedonia",
+    "Slovenia",
+    "Lithuania",
+    "Kosovo"
    ],
    "availability": null,
    "zeroSugar": true,
    "since": null,
-   "update": "Now also listed on the North Macedonia range",
-   "sourceURL": "https://www.coca-cola.com/mk/mk/brands/fanta",
-   "changed": "2026-12-18",
+   "update": "Now also listed on the Slovenia, Lithuania and Kosovo ranges",
+   "sourceURL": "https://www.coca-cola.com/lt/lt/brands/fanta",
+   "changed": "2026-12-21",
    "discontinued": false
   },
   {
@@ -981,14 +988,15 @@
     "Slovakia",
     "Bulgaria",
     "Belgium",
-    "Sweden"
+    "Sweden",
+    "Lithuania"
    ],
    "availability": null,
    "zeroSugar": null,
    "since": "2026",
-   "update": "Now also confirmed in Sweden, as a limited edition from April 2026",
-   "sourceURL": "https://www.mynewsdesk.com/se/coca-cola_drycker_sverige_ab/pressreleases/fanta-levlar-upp-med-xbox-slaepper-diablo-inspirerade-smaken-crimson-cherry-3442261",
-   "changed": "2026-11-17",
+   "update": "Now also listed on the Lithuania range",
+   "sourceURL": "https://www.coca-cola.com/lt/lt/brands/fanta",
+   "changed": "2026-12-21",
    "discontinued": false
   },
   {
