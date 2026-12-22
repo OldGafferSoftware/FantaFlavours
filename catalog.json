@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "version": 38,
- "generated": "2026-12-21",
+ "version": 39,
+ "generated": "2026-12-22",
  "count": 191,
  "license": "CC BY-SA 4.0",
  "attribution": "https://github.com/OldGafferSoftware/FantaFlavours#attribution",
@@ -350,14 +350,15 @@
     "Belgium",
     "Greece",
     "Cyprus",
-    "Kosovo"
+    "Kosovo",
+    "Netherlands"
    ],
    "availability": null,
    "zeroSugar": true,
    "since": null,
-   "update": "Now also listed on the Kosovo range",
-   "sourceURL": "https://www.coca-cola.com/xk/sr/brands/fanta",
-   "changed": "2026-12-21",
+   "update": "Now also listed on the Netherlands range",
+   "sourceURL": "https://www.coca-cola.com/nl/nl/brands/fanta",
+   "changed": "2026-12-22",
    "discontinued": false
   },
   {
@@ -414,14 +415,17 @@
     "Algeria",
     "Cyprus",
     "Slovenia",
-    "Lithuania"
+    "Lithuania",
+    "Latvia",
+    "Estonia",
+    "Netherlands"
    ],
    "availability": null,
    "zeroSugar": true,
    "since": null,
-   "update": "Now also listed on the Slovenia and Lithuania ranges",
-   "sourceURL": "https://www.coca-cola.com/si/sl/brands/fanta",
-   "changed": "2026-12-21",
+   "update": "Now also listed on the Latvia, Estonia and Netherlands ranges",
+   "sourceURL": "https://www.coca-cola.com/nl/nl/brands/fanta",
+   "changed": "2026-12-22",
    "discontinued": false
   },
   {
@@ -447,14 +451,16 @@
     "North Macedonia",
     "Slovenia",
     "Lithuania",
-    "Kosovo"
+    "Kosovo",
+    "Latvia",
+    "Estonia"
    ],
    "availability": null,
    "zeroSugar": true,
    "since": null,
-   "update": "Now also listed on the Slovenia, Lithuania and Kosovo ranges",
-   "sourceURL": "https://www.coca-cola.com/lt/lt/brands/fanta",
-   "changed": "2026-12-21",
+   "update": "Now also listed on the Latvia and Estonia ranges",
+   "sourceURL": "https://www.coca-cola.com/lv/lv/brands/fanta",
+   "changed": "2026-12-22",
    "discontinued": false
   },
   {
@@ -989,14 +995,16 @@
     "Bulgaria",
     "Belgium",
     "Sweden",
-    "Lithuania"
+    "Lithuania",
+    "Latvia",
+    "Estonia"
    ],
    "availability": null,
    "zeroSugar": null,
    "since": "2026",
-   "update": "Now also listed on the Lithuania range",
-   "sourceURL": "https://www.coca-cola.com/lt/lt/brands/fanta",
-   "changed": "2026-12-21",
+   "update": "Now also listed on the Latvia and Estonia ranges",
+   "sourceURL": "https://www.coca-cola.com/lv/lv/brands/fanta",
+   "changed": "2026-12-22",
    "discontinued": false
   },
   {
