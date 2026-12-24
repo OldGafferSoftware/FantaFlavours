@@ -1,8 +1,8 @@
 {
  "schemaVersion": 1,
- "version": 39,
- "generated": "2026-12-22",
- "count": 191,
+ "version": 40,
+ "generated": "2026-12-24",
+ "count": 195,
  "license": "CC BY-SA 4.0",
  "attribution": "https://github.com/OldGafferSoftware/FantaFlavours#attribution",
  "flavours": [
@@ -3370,6 +3370,70 @@
    "update": "Limited-time release in Japan from July 2018",
    "sourceURL": "https://www.coca-cola.com/jp/ja/media-center/news-20180704-11",
    "changed": "2026-12-20",
+   "discontinued": false
+  },
+  {
+   "id": "fanta-panem-pop",
+   "name": "Fanta Panem Pop",
+   "notes": "A grape and vanilla soda made for The Hunger Games: Sunrise on the Reaping, poured from Coca-Cola Freestyle machines at AMC cinemas.",
+   "status": "retired",
+   "markets": [
+    "US"
+   ],
+   "availability": "Coca-Cola Freestyle machines at AMC Theatres",
+   "zeroSugar": null,
+   "since": "2026-11",
+   "update": "Limited AMC Theatres run ended on 30 November 2026",
+   "sourceURL": "https://www.aol.com/articles/coca-cola-just-dropped-3-100000000.html",
+   "changed": "2026-12-24",
+   "discontinued": true
+  },
+  {
+   "id": "fanta-mystery-blue",
+   "name": "Fanta Mystery Blue",
+   "notes": "A blue mystery-flavour soda, the first Japanese release in the What The Fanta series, made in Japan with sugar.",
+   "status": "limited",
+   "markets": [
+    "Japan"
+   ],
+   "availability": null,
+   "zeroSugar": false,
+   "since": "2022-09",
+   "update": "Limited-time release in Japan from September 2022",
+   "sourceURL": "https://www.coca-cola.com/jp/ja/media-center/news-20220905-11",
+   "changed": "2026-12-24",
+   "discontinued": false
+  },
+  {
+   "id": "fanta-mystery-sweets",
+   "name": "Fanta Mystery Sweets",
+   "notes": "A sugar-free mystery soda meant to taste like a dessert, the second Japanese What The Fanta release and Fanta Japan's first sweets flavour.",
+   "status": "limited",
+   "markets": [
+    "Japan"
+   ],
+   "availability": null,
+   "zeroSugar": true,
+   "since": "2023-06",
+   "update": "Limited-time release in Japan from June 2023",
+   "sourceURL": "https://www.coca-cola.com/jp/ja/media-center/news-20230607-1030",
+   "changed": "2026-12-24",
+   "discontinued": false
+  },
+  {
+   "id": "fanta-mystery-retro",
+   "name": "Fanta Mystery Retro",
+   "notes": "A sugar-free, neon green mystery fruit soda recreating a nostalgic taste, sold in 1980s-style Fanta packaging as the third Japanese What The Fanta release.",
+   "status": "limited",
+   "markets": [
+    "Japan"
+   ],
+   "availability": null,
+   "zeroSugar": true,
+   "since": "2024-05",
+   "update": "Limited-time release in Japan from May 2024",
+   "sourceURL": "https://www.coca-cola.com/jp/ja/media-center/news-20240520-11",
+   "changed": "2026-12-24",
    "discontinued": false
   }
  ]
