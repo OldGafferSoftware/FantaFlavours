@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "version": 40,
- "generated": "2026-12-24",
+ "version": 41,
+ "generated": "2026-12-26",
  "count": 195,
  "license": "CC BY-SA 4.0",
  "attribution": "https://github.com/OldGafferSoftware/FantaFlavours#attribution",
@@ -115,14 +115,15 @@
     "Costa Rica",
     "Moldova",
     "North Macedonia",
-    "Slovenia"
+    "Slovenia",
+    "Montenegro"
    ],
    "availability": null,
    "zeroSugar": true,
    "since": null,
-   "update": "Now also listed on the Slovenia range",
-   "sourceURL": "https://www.coca-cola.com/si/sl/brands/fanta",
-   "changed": "2026-12-21",
+   "update": "Now also listed on the Montenegro range",
+   "sourceURL": "https://www.coca-cola.com/me/me/brands/fanta",
+   "changed": "2026-12-26",
    "discontinued": false
   },
   {
@@ -418,14 +419,15 @@
     "Lithuania",
     "Latvia",
     "Estonia",
-    "Netherlands"
+    "Netherlands",
+    "Bosnia and Herzegovina"
    ],
    "availability": null,
    "zeroSugar": true,
    "since": null,
-   "update": "Now also listed on the Latvia, Estonia and Netherlands ranges",
-   "sourceURL": "https://www.coca-cola.com/nl/nl/brands/fanta",
-   "changed": "2026-12-22",
+   "update": "Now also listed on the Bosnia and Herzegovina range",
+   "sourceURL": "https://www.coca-cola.com/ba/bs/brands/fanta",
+   "changed": "2026-12-26",
    "discontinued": false
   },
   {
@@ -453,14 +455,15 @@
     "Lithuania",
     "Kosovo",
     "Latvia",
-    "Estonia"
+    "Estonia",
+    "Montenegro"
    ],
    "availability": null,
    "zeroSugar": true,
    "since": null,
-   "update": "Now also listed on the Latvia and Estonia ranges",
-   "sourceURL": "https://www.coca-cola.com/lv/lv/brands/fanta",
-   "changed": "2026-12-22",
+   "update": "Now also listed on the Montenegro range",
+   "sourceURL": "https://www.coca-cola.com/me/me/brands/fanta",
+   "changed": "2026-12-26",
    "discontinued": false
   },
   {
@@ -1203,14 +1206,15 @@
     "Bulgaria",
     "Ukraine",
     "Moldova",
-    "North Macedonia"
+    "North Macedonia",
+    "Montenegro"
    ],
    "availability": null,
    "zeroSugar": null,
    "since": null,
-   "update": "Now also listed on the North Macedonia range",
-   "sourceURL": "https://www.coca-cola.com/mk/mk/brands/fanta",
-   "changed": "2026-12-18",
+   "update": "Now also listed on the Montenegro range",
+   "sourceURL": "https://www.coca-cola.com/me/me/brands/fanta",
+   "changed": "2026-12-26",
    "discontinued": false
   },
   {
