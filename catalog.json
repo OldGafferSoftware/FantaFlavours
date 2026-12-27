@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "version": 41,
- "generated": "2026-12-26",
+ "version": 42,
+ "generated": "2026-12-27",
  "count": 195,
  "license": "CC BY-SA 4.0",
  "attribution": "https://github.com/OldGafferSoftware/FantaFlavours#attribution",
@@ -352,14 +352,15 @@
     "Greece",
     "Cyprus",
     "Kosovo",
-    "Netherlands"
+    "Netherlands",
+    "Azerbaijan"
    ],
    "availability": null,
    "zeroSugar": true,
    "since": null,
-   "update": "Now also listed on the Netherlands range",
-   "sourceURL": "https://www.coca-cola.com/nl/nl/brands/fanta",
-   "changed": "2026-12-22",
+   "update": "Now also listed on the Azerbaijan range",
+   "sourceURL": "https://www.coca-cola.com/az/az/brands/fanta",
+   "changed": "2026-12-27",
    "discontinued": false
   },
   {
@@ -1049,14 +1050,15 @@
    "notes": "A pomegranate soda (Fanta Nar).",
    "status": "current",
    "markets": [
-    "Turkey"
+    "Turkey",
+    "Azerbaijan"
    ],
    "availability": null,
    "zeroSugar": null,
    "since": null,
-   "update": "New in Turkey",
-   "sourceURL": "https://www.coca-cola.com/tr/tr/brands/fanta",
-   "changed": null,
+   "update": "Now also listed on the Azerbaijan range",
+   "sourceURL": "https://www.coca-cola.com/az/az/brands/fanta",
+   "changed": "2026-12-27",
    "discontinued": false
   },
   {
@@ -1167,14 +1169,15 @@
     "Tajikistan",
     "Bangladesh",
     "Algeria",
-    "Mongolia"
+    "Mongolia",
+    "Azerbaijan"
    ],
    "availability": null,
    "zeroSugar": true,
    "since": null,
-   "update": "Now also listed on the Mongolia range",
-   "sourceURL": "https://www.coca-cola.com/mn/en/brands/fanta",
-   "changed": "2026-12-12",
+   "update": "Now also listed on the Azerbaijan range",
+   "sourceURL": "https://www.coca-cola.com/az/az/brands/fanta",
+   "changed": "2026-12-27",
    "discontinued": false
   },
   {
