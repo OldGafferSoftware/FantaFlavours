@@ -1,8 +1,8 @@
 {
  "schemaVersion": 1,
- "version": 42,
- "generated": "2026-12-27",
- "count": 195,
+ "version": 43,
+ "generated": "2026-12-30",
+ "count": 197,
  "license": "CC BY-SA 4.0",
  "attribution": "https://github.com/OldGafferSoftware/FantaFlavours#attribution",
  "flavours": [
@@ -3441,6 +3441,38 @@
    "update": "Limited-time release in Japan from May 2024",
    "sourceURL": "https://www.coca-cola.com/jp/ja/media-center/news-20240520-11",
    "changed": "2026-12-24",
+   "discontinued": false
+  },
+  {
+   "id": "fanta-royal-guardian-grape",
+   "name": "Fanta Royal Guardian Grape",
+   "notes": "A grape and strawberry soda mixed with a splash of Sprite, made for the Avengers: Doomsday film and poured from Coca-Cola Freestyle machines.",
+   "status": "limited",
+   "markets": [
+    "US"
+   ],
+   "availability": "Coca-Cola Freestyle machines at participating US cinemas, through 12 January 2027",
+   "zeroSugar": null,
+   "since": "2026-12",
+   "update": "Limited cinema run began on 23 December 2026",
+   "sourceURL": "https://www.tasteofhome.com/article/coca-cola-avengers-doomsday/",
+   "changed": "2026-12-30",
+   "discontinued": false
+  },
+  {
+   "id": "fanta-premier-torokeru-momo",
+   "name": "Fanta Premier Torokeru Momo",
+   "notes": "A thick, smooth peach soda for Japan's adult Premier line, made with white peach purée and white and yellow peach juice.",
+   "status": null,
+   "markets": [
+    "Japan"
+   ],
+   "availability": null,
+   "zeroSugar": false,
+   "since": "2023-01",
+   "update": "Confirmed as launched in Japan on 30 January 2023; current status not confirmed",
+   "sourceURL": "https://www.coca-cola.com/jp/ja/media-center/news-20230127-11",
+   "changed": "2026-12-30",
    "discontinued": false
   }
  ]
