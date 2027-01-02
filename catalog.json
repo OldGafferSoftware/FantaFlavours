@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "version": 43,
- "generated": "2026-12-30",
+ "version": 44,
+ "generated": "2027-01-02",
  "count": 197,
  "license": "CC BY-SA 4.0",
  "attribution": "https://github.com/OldGafferSoftware/FantaFlavours#attribution",
@@ -121,9 +121,9 @@
    "availability": null,
    "zeroSugar": true,
    "since": null,
-   "update": "Now also listed on the Montenegro range",
-   "sourceURL": "https://www.coca-cola.com/me/me/brands/fanta",
-   "changed": "2026-12-26",
+   "update": "Zero sugar version launched across Brazil in December 2026",
+   "sourceURL": "https://www.coca-cola.com/br/pt/media-center/fanta-uva-zero",
+   "changed": "2027-01-02",
    "discontinued": false
   },
   {
